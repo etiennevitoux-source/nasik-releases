@@ -2,19 +2,6 @@
 
 Client musical pour DroppedNeedle : écoute de ta bibliothèque, recherche intelligente et demandes de musique en un geste.
 
-## 📸 Aperçu
-
-<p>
-  <img src="screenshots/accueil.png" width="200" alt="Accueil">
-  <img src="screenshots/recherche-resultats.png" width="200" alt="Recherche">
-  <img src="screenshots/lecteur.png" width="200" alt="Lecteur">
-</p>
-<p>
-  <img src="screenshots/bibliotheque.png" width="200" alt="Bibliothèque">
-  <img src="screenshots/album.png" width="200" alt="Album">
-  <img src="screenshots/paroles.png" width="200" alt="Paroles">
-</p>
-
 ## 📥 Télécharger l'appli (Android)
 
 **[⬇️ Télécharger la dernière version (APK)](https://github.com/etiennevitoux-source/nasik-releases/releases/latest)**
